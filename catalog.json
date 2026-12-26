@@ -7,11 +7,34 @@
       "title": "Code Vein",
       "edition": "Seamless Co-op 3P",
       "tagline": "The full story with up to three Revenants, a synced party HUD and Discord invites.",
-      "features": ["3-player story", "Synced party HUD", "Discord invites", "Auto-updates"],
+      "features": [
+        "3-player story",
+        "Synced party HUD",
+        "Discord invites",
+        "Auto-updates"
+      ],
       "steam_app_id": "678960",
       "featured": true,
       "public": false,
-      "guilds": ["688387187288309813"]
+      "guilds": [
+        "688387187288309813"
+      ]
+    },
+    {
+      "id": "mhw",
+      "kind": "steam",
+      "title": "Monster Hunter: World",
+      "edition": "Squad hunts",
+      "tagline": "Launch straight into the hunt with the crew through Steam.",
+      "features": [],
+      "steam_app_id": "582010",
+      "exe": "MonsterHunterWorld.exe",
+      "featured": false,
+      "public": false,
+      "guilds": [
+        "688387187288309813"
+      ],
+      "min_launcher": "2.0.3"
     }
   ]
 }
