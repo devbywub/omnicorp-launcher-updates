@@ -25,7 +25,7 @@
       "kind": "steam",
       "title": "Monster Hunter: World",
       "edition": "Squad hunts",
-      "tagline": "Launch straight into the hunt with the crew through Steam.",
+      "tagline": "Hunt together with seamless co-op, player trading and the crew’s mods, installed in one click.",
       "features": [],
       "steam_app_id": "582010",
       "exe": "MonsterHunterWorld.exe",
@@ -34,7 +34,8 @@
       "guilds": [
         "688387187288309813"
       ],
-      "min_launcher": "2.0.3"
+      "min_launcher": "2.0.3",
+      "mods": true
     }
   ]
 }
