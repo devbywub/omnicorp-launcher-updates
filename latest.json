@@ -1,0 +1,11 @@
+{
+    "version":  "2.0.4",
+    "notes":  "Reads its update feed and mod packages from private repos. Code Vein now installs from the modding data repo with a checksum check.",
+    "pub_date":  "2026-12-26T19:27:11Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDVxNnd5TjF1cHQ5Rm01NXk4Y0xnSWNDNkpSNkQrL2trM3p2d1k4YW9vdTlTYmtINUUvQVNzS1h4M1JKYkxpV1lFRnpuWnRqZGhiT2RBcXRoNW1QWnowWXdRTG5sSWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEzMjMxCWZpbGU6T21uaWNvcnAgTGF1bmNoZXJfMi4wLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC40CjYrMmtTWDlEODFONFJ2NHNHakh5ZGhOc0FMSm5jWUIrTEUrNjBmL1FGeUwyRzhndGZPMnZTUjJNbzg3cVJLeU1mYmdUWldPRGMrYlJaMnpHb0xmZENnPT0K",
+                                             "url":  "https://api.github.com/repos/devbywub/omnicorp-launcher-updates/releases/assets/948216636"
+                                         }
+                  }
+}
