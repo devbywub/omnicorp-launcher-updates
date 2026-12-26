@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "codevein",
+      "kind": "codevein",
+      "title": "Code Vein",
+      "edition": "Seamless Co-op 3P",
+      "tagline": "The full story with up to three Revenants, a synced party HUD and Discord invites.",
+      "features": ["3-player story", "Synced party HUD", "Discord invites", "Auto-updates"],
+      "steam_app_id": "678960",
+      "featured": true,
+      "public": false,
+      "guilds": ["688387187288309813"]
+    }
+  ]
+}
