@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.5",
-    "notes":  "Monster Hunter: World mods install from the launcher. Remove puts your game folder back as it was.",
-    "pub_date":  "2026-12-26T20:02:29Z",
+    "version":  "2.0.6",
+    "notes":  "Code Vein\u0027s page notices when the game closes.",
+    "pub_date":  "2026-12-27T23:06:00Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDVxNnd5TjF1cG4zTzlWaUQveWhBKzIwandQY094R01xVXZ5RTR0Vm9ZNkcwTEJzUGN3Ym1mTnhXS05XTmNQWmFTSFA4N2RBTzUxN0lGTjhHRFd4N1R6NmY4K2lxdHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE1MzQzCWZpbGU6T21uaWNvcnAgTGF1bmNoZXJfMi4wLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC41ClFGMDU1dkJrUithSEtJb2szQ2NJWFQvR2tRL3ltczNpVTdaTjQ5YVBObTlhcTROaXp4Ym9HWFR3ampIY1dsNFhmTmhkZ3EvUkJQbk1uWVNkRmEyWkF3PT0K",
-                                             "url":  "https://api.github.com/repos/devbywub/omnicorp-launcher-updates/releases/assets/948364944"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDVxNnd5TjF1cGxJN2d5clptbTRTdkFHbTlrZ0VIYU1vU2p4ZFUweVJHeFRZUzAvTnVmYWZ6bDgyQTRNcjBMc0wxazBJSCtXNzdIVENsT0djU3MwNFdIZVdhdzNMZFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDEyNzUwCWZpbGU6T21uaWNvcnAgTGF1bmNoZXJfMi4wLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC42ClAyR0RHSytqaVRzeUh1K01lZzAxUzRHNFcvMTRsSTl5U2ZraHB6VXVyTmlQRDVrMWRJSE4vWW82c05HTStlZit5ejNsSW00M0N3KzhVK2trdFhIMUF3PT0K",
+                                             "url":  "https://api.github.com/repos/devbywub/omnicorp-launcher-updates/releases/assets/954929224"
                                          }
                   }
 }
