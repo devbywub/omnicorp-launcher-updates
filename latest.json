@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.6",
-    "notes":  "Code Vein\u0027s page notices when the game closes.",
-    "pub_date":  "2026-12-27T23:06:00Z",
+    "version":  "2.0.7",
+    "notes":  "Theme maker: make your own themes in Settings. New Phantom theme.",
+    "pub_date":  "2026-12-27T23:23:32Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDVxNnd5TjF1cGxJN2d5clptbTRTdkFHbTlrZ0VIYU1vU2p4ZFUweVJHeFRZUzAvTnVmYWZ6bDgyQTRNcjBMc0wxazBJSCtXNzdIVENsT0djU3MwNFdIZVdhdzNMZFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDEyNzUwCWZpbGU6T21uaWNvcnAgTGF1bmNoZXJfMi4wLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC42ClAyR0RHSytqaVRzeUh1K01lZzAxUzRHNFcvMTRsSTl5U2ZraHB6VXVyTmlQRDVrMWRJSE4vWW82c05HTStlZit5ejNsSW00M0N3KzhVK2trdFhIMUF3PT0K",
-                                             "url":  "https://api.github.com/repos/devbywub/omnicorp-launcher-updates/releases/assets/954929224"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDVxNnd5TjF1cHAvVjgxT01lajB4ZzBSRWJlWnpON2tXenZ4ek14T0ZuOVNPVXRmQmhVczZEK24xSVFZV2xneE9BVjNaQ01veTVqSElvRFd2RGVmTlBGTUxzdXBxYVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDEzODA2CWZpbGU6T21uaWNvcnAgTGF1bmNoZXJfMi4wLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC43Cm5QdEhVUEhHZ2s3Zk5yNXpacVF0dnVRVzFNL1daOFI4R1VuZ3ZMZ3ZOMlprTWYwU0gyTklTTTRGc1IzalFNZEt6YnlzYndmMjRKTFk0WDBMQXk0N0JRPT0K",
+                                             "url":  "https://api.github.com/repos/devbywub/omnicorp-launcher-updates/releases/assets/954997370"
                                          }
                   }
 }
