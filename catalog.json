@@ -36,6 +36,23 @@
       ],
       "min_launcher": "2.0.3",
       "mods": true
+    },
+    {
+      "id": "nuclearnightmare",
+      "kind": "steam",
+      "title": "Nuclear Nightmare",
+      "edition": "Crew emotes",
+      "tagline": "Co-op horror with the crew's dance pack: fifteen extra emotes on the wheel, installed in one click.",
+      "features": [],
+      "steam_app_id": "2909110",
+      "exe": "NuclearNightmare-Win64-Shipping.exe",
+      "featured": false,
+      "public": false,
+      "guilds": [
+        "688387187288309813"
+      ],
+      "min_launcher": "2.0.3",
+      "mods": true
     }
   ]
 }
