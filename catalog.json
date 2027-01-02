@@ -52,7 +52,34 @@
         "688387187288309813"
       ],
       "min_launcher": "2.0.3",
-      "mods": true
+      "mods": true,
+      "settings": {
+        "file": "NuclearNightmare/Binaries/Win64/ue4ss/Mods/NNPoints/nnpoints-settings.txt",
+        "title": "Teclas de puntos",
+        "note": "Se aplica la próxima vez que abras el juego.",
+        "fields": [
+          {
+            "key": "add_key",
+            "label": "Añadir puntos",
+            "kind": "key",
+            "default": "PAGE_UP"
+          },
+          {
+            "key": "remove_key",
+            "label": "Quitar puntos",
+            "kind": "key",
+            "default": "PAGE_DOWN"
+          },
+          {
+            "key": "amount",
+            "label": "Cantidad por pulsación",
+            "kind": "number",
+            "default": "1000",
+            "min": 1,
+            "max": 1000000
+          }
+        ]
+      }
     }
   ]
 }
